@@ -1,0 +1,26 @@
+name: WaitForMe
+description: $description
+prefix: WaitForMe
+version: '${version}'
+
+main: org.goofert.waitforme.WaitForMe
+api-version: '1.21.7'
+load: POSTWORLD
+softdepend: [ PlaceholderAPI, LuckPerms ]
+
+authors: [ g0ofert_ ]
+website: https://jago.zip
+
+commands:
+  waitforme:
+    description: Check WaitForMe status, reload configuration, or manage manual lock overrides.
+    usage: /waitforme <status|reload|modes>
+    aliases: [ wfm ]
+
+permissions:
+  waitforme.admin:
+    description: Allows reloading WaitForMe configuration and managing lock overrides (/waitforme modes).
+    default: op
+  waitforme.bypass:
+    description: Exempts a player from being locked or shown the waiting dialog.
+    default: false
